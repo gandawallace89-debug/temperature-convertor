@@ -23,5 +23,5 @@
 
         </form>
     </body>
-    <script src="practice.js"></script>
+    <script src="script.js"></script>
 </html>
